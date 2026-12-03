@@ -48,7 +48,7 @@
 | --- | --- | --- | --- |
 | 🗓️ [Self Work Station](https://github.com/wanghaorui413-stack/self-work-station) | 秋招邮件太多，面试和测评容易漏 | 大模型抽取 + 原文核验 + 人工确认；分层排程 | 本人每天在用，61 项自动化测试全部通过 |
 | 🧳 [AI Trip Planner](https://github.com/wanghaorui413-stack/ai-trip-planner) | 通用大模型给的行程常常超预算 | RAG 只补推荐理由，预算和排序交给规则 | [PRD](https://github.com/wanghaorui413-stack/ai-trip-planner/blob/main/docs/PRD.md) + [评测](https://github.com/wanghaorui413-stack/ai-trip-planner/blob/main/docs/EVALUATION.md)：24 个场景过 20 个 |
-| 🛒 [拾货 · 商家工作台](https://github.com/wanghaorui413-stack/ecommerce-workbench) | 个人卖家选品、算利润全靠脑子和表格 | 先写需求和规格，拆 issue 迭代；利润口径写清楚 | [规格](https://github.com/wanghaorui413-stack/ecommerce-workbench/blob/integration/ecommerce-v1/docs/spec.md) + [验收报告](https://github.com/wanghaorui413-stack/ecommerce-workbench/blob/integration/ecommerce-v1/docs/validation-report.md)：49 项测试通过 |
+| 🛒 [拾货 · 商家工作台](https://github.com/wanghaorui413-stack/ecommerce-workbench) | 个人卖家选品、算利润全靠脑子和表格 | 先写需求和规格，拆 issue 迭代；利润口径写清楚 | [规格](https://github.com/wanghaorui413-stack/ecommerce-workbench/blob/main/docs/spec.md) + [验收报告](https://github.com/wanghaorui413-stack/ecommerce-workbench/blob/main/docs/validation-report.md)：49 项测试通过 |
 | ⌨️ [TypeAhead](https://github.com/wanghaorui413-stack/ielts-type-lab) | 雅思机考写作打字慢 | 限时写作 + 跟打 + 闯关；埋点统计功能使用 | 无需账号，打开即练 |
 | 🖐️ [Gesture Memory Gallery](https://github.com/wanghaorui413-stack/gesture-memory-gallery) | 想送一份能"玩"的照片礼物 | 浏览器内手势识别，打包成单个 HTML | 单个 HTML 文件交付，双击即开 |
 | 🌊 [Chlorophyll Lab](projects/chlorophyll-lab) | 用卫星光谱估算水体叶绿素 | 模型比较、交叉验证、越界拦截 | 33 项测试，评估口径写明 |
@@ -93,13 +93,13 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/wanghaorui413-stack/ecommerce-workbench/integration/ecommerce-v1/docs/screenshots/overview.png" alt="经营概览：待办事项" /></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/wanghaorui413-stack/ecommerce-workbench/integration/ecommerce-v1/docs/screenshots/products.png" alt="选品库：预计利润与利润率" /></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/wanghaorui413-stack/ecommerce-workbench/main/docs/screenshots/overview.png" alt="经营概览：待办事项" /></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/wanghaorui413-stack/ecommerce-workbench/main/docs/screenshots/products.png" alt="选品库：预计利润与利润率" /></td>
   </tr>
 </table>
 
 - **问题：** 刚开始做电商的个人卖家，选品、算成本、记订单都散在表格里，"这件到底赚不赚钱"说不清。
-- **过程：** 先把需求讨论写成[产品简报](https://github.com/wanghaorui413-stack/ecommerce-workbench/blob/integration/ecommerce-v1/docs/product-brief.md)和[规格](https://github.com/wanghaorui413-stack/ecommerce-workbench/blob/integration/ecommerce-v1/docs/spec.md)，明确首版不做什么（平台采集、自动发货、多用户）；再拆成 9 个任务 Issue，逐个分支实现，合并前做独立审查。
+- **过程：** 先把需求讨论写成[产品简报](https://github.com/wanghaorui413-stack/ecommerce-workbench/blob/main/docs/product-brief.md)和[规格](https://github.com/wanghaorui413-stack/ecommerce-workbench/blob/main/docs/spec.md)，明确首版不做什么（平台采集、自动发货、多用户）；再拆成 9 个任务 Issue，逐个分支实现，合并前做独立审查。
 - **口径：** 预计单件利润扣除进货、运费、包装、平台和推广费用；成本没填全就只显示"暂估"，不把未知当成零。导入先预览、逐行报错，全部通过才整批写入。
 - **验收：** 17 个测试文件、49 项测试通过，类型检查和构建通过；没在真实浏览器里测完的上传流程，报告里如实标为未通过。
 
